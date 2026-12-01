@@ -36,11 +36,12 @@
 
 ## Install
 
-1. Download `Velsub-<version>-win-x64.zip` from [Releases](https://github.com/vel-apps/velsub/releases/latest).
-2. Unzip it anywhere you like (for example `D:\Apps\Velsub`).
-3. Run `Velsub.exe`. Nothing else needs to be installed.
-4. To open videos with Velsub by double-clicking them: Settings → File associations.
-5. To update: close Velsub and overwrite the files in your existing folder with the ones from the new zip. Your settings and resume history are kept.
+1. Download `Velsub-<version>-setup.exe` from [Releases](https://github.com/vel-apps/velsub/releases/latest) and run it.
+2. Follow the steps; Velsub appears in the Start menu. No administrator rights needed.
+3. To open videos with Velsub by double-clicking them: Settings → File associations.
+
+- **Update:** run the installer of the new version. Your settings and resume history are kept.
+- **Portable (no install):** download `Velsub-<version>-win-x64-portable.zip`, unzip it anywhere you like (for example `D:\Apps\Velsub`) and run `Velsub.exe`. To update, close Velsub and overwrite the files with the ones from the new zip.
 
 ### If Windows shows "Windows protected your PC" on the first run
 
@@ -85,7 +86,8 @@ Click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't co
 - You can change shortcuts in Settings → Shortcuts, up to two per action.
 - You can also drag video and subtitle files onto the window.
 - Settings are stored in `%APPDATA%\Velsub`.
-- To uninstall, delete the unzipped folder. To remove settings too, also delete `%APPDATA%\Velsub` and `%LOCALAPPDATA%\Velsub`. If you set up file associations, turn them off in Settings → File associations first.
+- To uninstall, go to Settings → Apps → Installed apps and remove Velsub. File associations are removed too. To remove settings as well, also delete `%APPDATA%\Velsub` and `%LOCALAPPDATA%\Velsub`.
+- Portable (zip) version: delete the unzipped folder. If you set up file associations, turn them off in Settings → File associations first.
 
 ## Feedback
 

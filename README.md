@@ -36,11 +36,12 @@
 
 ## 설치
 
-1. [Releases](https://github.com/vel-apps/velsub/releases/latest)에서 `Velsub-<버전>-win-x64.zip`을 받습니다.
-2. 원하는 곳(예: `D:\Apps\Velsub`)에 압축을 풉니다.
-3. `Velsub.exe`를 실행합니다. 따로 설치할 프로그램은 없습니다.
-4. 영상을 더블클릭해서 Velsub으로 열려면: 설정 → 파일 연결.
-5. 업데이트: Velsub을 끄고, 새 zip의 파일을 기존 폴더에 덮어쓰면 됩니다. 설정과 이어 보기 기록은 그대로 남습니다.
+1. [Releases](https://github.com/vel-apps/velsub/releases/latest)에서 `Velsub-<버전>-setup.exe`를 받아 실행합니다.
+2. 안내에 따라 설치하면 시작 메뉴에 Velsub이 생깁니다. 관리자 권한은 필요 없습니다.
+3. 영상을 더블클릭해서 Velsub으로 열려면: 설정 → 파일 연결.
+
+- **업데이트:** 새 버전의 설치 파일을 실행하면 됩니다. 설정과 이어 보기 기록은 그대로 남습니다.
+- **설치 없이 쓰기:** `Velsub-<버전>-win-x64-portable.zip`을 받아 원하는 곳(예: `D:\Apps\Velsub`)에 압축을 풀고 `Velsub.exe`를 실행합니다. 업데이트는 Velsub을 끄고 새 zip의 파일을 덮어쓰면 됩니다.
 
 ### 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면
 
@@ -85,7 +86,8 @@
 - 단축키는 설정 → 단축키에서 동작마다 두 개까지 바꿀 수 있습니다.
 - 영상과 자막 파일을 창에 끌어다 놓아도 열립니다.
 - 설정은 `%APPDATA%\Velsub`에 저장됩니다.
-- 제거: 압축을 푼 폴더를 지우면 됩니다. 설정까지 지우려면 `%APPDATA%\Velsub`, `%LOCALAPPDATA%\Velsub` 폴더도 지웁니다. 파일 연결을 했다면 지우기 전에 설정 → 파일 연결에서 해제하세요.
+- 제거: 설정 → 앱 → 설치된 앱에서 Velsub을 제거합니다. 파일 연결도 함께 지워집니다. 설정까지 지우려면 `%APPDATA%\Velsub`, `%LOCALAPPDATA%\Velsub` 폴더도 지웁니다.
+- 포터블(zip)로 쓰던 경우: 압축을 푼 폴더를 지우면 됩니다. 파일 연결을 했다면 지우기 전에 설정 → 파일 연결에서 해제하세요.
 
 ## 문제 신고 · 의견
 
