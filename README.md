@@ -26,7 +26,8 @@
 - **재생 속도 · 대사 잘 들리게** — 음 높이를 유지한 채 0.25~3배 속도, 큰 소리는 줄이고 작은 대사는 키우는 야간 모드.
 - **자막 · 음성 트랙** — 파일 안 자막과 영상 옆 자막 파일을 한 목록에서 고르고, 이름이 비슷한 자막 파일은 자동으로 불러옵니다 (SRT · SMI · ASS · WebVTT).
 - **하드웨어 디코딩** — 그래픽카드로 영상을 디코딩하고, 코덱 팩을 따로 설치하지 않아도 대부분의 영상을 재생합니다.
-- **한국어 · 영어** — Windows 표시 언어를 따르고, 설정에서 직접 고를 수도 있습니다.
+- **한국어 · 영어** — 운영체제 표시 언어를 따르고, 설정에서 직접 고를 수도 있습니다.
+- **Windows · macOS** — 두 운영체제 모두 지원합니다 (macOS는 Apple Silicon).
 
 | | |
 |---|---|
@@ -36,6 +37,8 @@
 
 ## 설치
 
+### Windows
+
 1. [Releases](https://github.com/vel-apps/velsub/releases/latest)에서 `Velsub-<버전>-setup.exe`를 받아 실행합니다.
 2. 안내에 따라 설치하면 시작 메뉴에 Velsub이 생깁니다. 관리자 권한은 필요 없습니다.
 3. 영상을 더블클릭해서 Velsub으로 열려면: 설정 → 파일 연결.
@@ -43,9 +46,18 @@
 - **업데이트:** 새 버전의 설치 파일을 실행하면 됩니다. 설정과 이어 보기 기록은 그대로 남습니다.
 - **설치 없이 쓰기:** `Velsub-<버전>-win-x64-portable.zip`을 받아 원하는 곳(예: `D:\Apps\Velsub`)에 압축을 풀고 `Velsub.exe`를 실행합니다. 업데이트는 Velsub을 끄고 새 zip의 파일을 덮어쓰면 됩니다.
 
-### 처음 실행할 때 "Windows의 PC 보호" 창이 뜨면
+**처음 실행할 때 "Windows의 PC 보호" 창이 뜨면** <b>[추가 정보] → [실행]</b>을 누르세요. 아직 코드 서명이 되어 있지 않은 새 프로그램이라 Windows가 한 번 확인하는 것입니다.
 
-<b>[추가 정보] → [실행]</b>을 누르세요. 아직 코드 서명이 되어 있지 않은 새 프로그램이라 Windows가 한 번 확인하는 것입니다.
+### macOS
+
+1. [Releases](https://github.com/vel-apps/velsub/releases/latest)에서 `Velsub-<버전>-macos-arm64.dmg`를 받아 엽니다.
+2. Velsub을 **응용 프로그램(Applications)** 폴더로 끌어다 놓습니다.
+3. 응용 프로그램 폴더에서 Velsub을 엽니다.
+
+- **업데이트:** 새 dmg의 Velsub을 응용 프로그램 폴더에 다시 끌어다 놓고 "대치"를 고릅니다. 설정은 그대로 남습니다.
+- 영상을 더블클릭해서 Velsub으로 열려면: 영상 파일에서 정보 가져오기(⌘I) → "다음으로 열기"에서 Velsub을 고르고 [모두 변경].
+
+**처음 열 때 "열 수 없습니다"라고 나오면** 시스템 설정 → <b>개인정보 보호 및 보안</b> → 아래쪽 Velsub 옆 <b>[그래도 열기]</b>를 누른 뒤 다시 엽니다. 아직 Apple 공증을 받지 않은 새 앱이라 macOS가 한 번 확인하는 것입니다.
 
 ## AI 자막 번역 쓰기
 
@@ -55,7 +67,7 @@
 2. 설정 → AI 번역에서 서비스를 고르고 키를 넣습니다. 번역할 언어도 여기서 고릅니다 (한국어 · 영어 · 일본어 · 중국어 간체).
 3. 영상을 열고 CC 버튼 → **AI 번역**을 누릅니다.
 
-- 키는 이 PC의 사용자 계정으로 암호화해 보관하고, 번역할 자막 글자 말고는 다른 곳으로 보내지 않습니다.
+- 키는 이 컴퓨터에만 안전하게 보관하고(Windows: 사용자 계정으로 암호화, macOS: 키체인), 번역할 자막 글자 말고는 다른 곳으로 보내지 않습니다.
 - 번역 자막은 영상 옆에 `영상이름.AI번역.ko.srt`로 저장되고, 다음에 열면 자동으로 불러옵니다.
 - 중간에 멈추거나 Velsub을 꺼도, 다시 CC → "AI 번역 이어하기"로 남은 줄만 번역합니다.
 - 이미지로 된 자막(PGS, VobSub)은 아직 번역하지 못합니다.
@@ -63,7 +75,8 @@
 ## 시스템 요구사항
 
 - Windows 10 또는 Windows 11, 64비트
-- 하드웨어 동영상 디코딩을 지원하는 그래픽카드 권장
+- macOS 13 이상, Apple Silicon (M1 이후)
+- 하드웨어 동영상 디코딩을 지원하는 그래픽카드 권장 (Windows)
 
 ## 사용 팁
 
@@ -83,11 +96,13 @@
 | `Ctrl` + `O` | 파일 열기 |
 | `Ctrl` + `,` | 설정 |
 
+- macOS에서는 `Ctrl` 대신 `⌘`를 씁니다 (예: `⌘` + `O`).
 - 단축키는 설정 → 단축키에서 동작마다 두 개까지 바꿀 수 있습니다.
 - 영상과 자막 파일을 창에 끌어다 놓아도 열립니다.
-- 설정은 `%APPDATA%\Velsub`에 저장됩니다.
-- 제거: 설정 → 앱 → 설치된 앱에서 Velsub을 제거합니다. 파일 연결도 함께 지워집니다. 설정까지 지우려면 `%APPDATA%\Velsub`, `%LOCALAPPDATA%\Velsub` 폴더도 지웁니다.
+- 설정은 Windows `%APPDATA%\Velsub`, macOS `~/Library/Application Support/Velsub`에 저장됩니다.
+- 제거 (Windows): 설정 → 앱 → 설치된 앱에서 Velsub을 제거합니다. 파일 연결도 함께 지워집니다. 설정까지 지우려면 `%APPDATA%\Velsub`, `%LOCALAPPDATA%\Velsub` 폴더도 지웁니다.
 - 포터블(zip)로 쓰던 경우: 압축을 푼 폴더를 지우면 됩니다. 파일 연결을 했다면 지우기 전에 설정 → 파일 연결에서 해제하세요.
+- 제거 (macOS): 응용 프로그램 폴더의 Velsub을 휴지통으로 옮깁니다. 설정까지 지우려면 `~/Library/Application Support/Velsub` 폴더도 지웁니다.
 
 ## 문제 신고 · 의견
 
@@ -105,4 +120,4 @@ AI 번역은 참고용이며 원문과 다르게 번역될 수 있습니다. 사
 
 © 2026 SHOCAT
 
-Velsub은 재생 엔진으로 [libmpv](https://mpv.io)(LGPL)를 씁니다. Velsub에 포함된 오픈소스 구성 요소와 라이선스, 소스 위치는 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)에 있습니다.
+Velsub은 재생 엔진으로 [libmpv](https://mpv.io)(LGPL)를 씁니다. Velsub에 포함된 오픈소스 구성 요소와 라이선스, 소스 위치는 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)(Windows), [THIRD-PARTY-NOTICES-macOS.txt](THIRD-PARTY-NOTICES-macOS.txt)(macOS)에 있습니다.

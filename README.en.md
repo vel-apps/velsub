@@ -26,7 +26,8 @@
 - **Speed · dialogue boost** — 0.25× to 3× without changing pitch, and a night mode that softens explosions and lifts quiet dialogue.
 - **Subtitle and audio tracks** — embedded and external subtitles in one list; subtitle files with matching names load automatically (SRT · SMI · ASS · WebVTT).
 - **Hardware decoding** — decoding runs on the graphics card, and most videos play without installing codec packs.
-- **Korean and English** — follows the Windows display language, or choose it in Settings.
+- **Korean and English** — follows the system display language, or choose it in Settings.
+- **Windows · macOS** — runs on both (macOS on Apple Silicon).
 
 | | |
 |---|---|
@@ -36,6 +37,8 @@
 
 ## Install
 
+### Windows
+
 1. Download `Velsub-<version>-setup.exe` from [Releases](https://github.com/vel-apps/velsub/releases/latest) and run it.
 2. Follow the steps; Velsub appears in the Start menu. No administrator rights needed.
 3. To open videos with Velsub by double-clicking them: Settings → File associations.
@@ -43,9 +46,18 @@
 - **Update:** run the installer of the new version. Your settings and resume history are kept.
 - **Portable (no install):** download `Velsub-<version>-win-x64-portable.zip`, unzip it anywhere you like (for example `D:\Apps\Velsub`) and run `Velsub.exe`. To update, close Velsub and overwrite the files with the ones from the new zip.
 
-### If Windows shows "Windows protected your PC" on the first run
+**If Windows shows "Windows protected your PC" on the first run,** click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't code-signed yet, so Windows asks once.
 
-Click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't code-signed yet, so Windows asks once.
+### macOS
+
+1. Download `Velsub-<version>-macos-arm64.dmg` from [Releases](https://github.com/vel-apps/velsub/releases/latest) and open it.
+2. Drag Velsub into the **Applications** folder.
+3. Open Velsub from Applications.
+
+- **Update:** drag Velsub from the new dmg into Applications again and choose "Replace". Your settings are kept.
+- To open videos with Velsub by double-clicking them: select a video, Get Info (⌘I) → "Open with" → Velsub → [Change All].
+
+**If macOS says Velsub can't be opened the first time,** go to System Settings → <b>Privacy & Security</b>, click <b>[Open Anyway]</b> next to Velsub, then open it again. Velsub isn't notarized by Apple yet, so macOS asks once.
 
 ## Using AI subtitle translation
 
@@ -55,7 +67,7 @@ Click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't co
 2. In Settings → AI translation, choose the service and enter your key. Pick the target language there too (Korean · English · Japanese · Simplified Chinese).
 3. Open a video, then click CC → **AI translation**.
 
-- Your key is stored encrypted for your Windows user account, and nothing but the subtitle text being translated is sent anywhere.
+- Your key stays on this computer (Windows: encrypted for your user account, macOS: Keychain), and nothing but the subtitle text being translated is sent anywhere.
 - The translation is saved next to the video as `video name.AI.en.srt` and loads automatically next time.
 - If you stop midway or quit Velsub, CC → "Resume AI translation" translates only the remaining lines.
 - Image-based subtitles (PGS, VobSub) can't be translated yet.
@@ -63,7 +75,8 @@ Click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't co
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit
-- A graphics card with hardware video decoding is recommended
+- macOS 13 or later, Apple Silicon (M1 or later)
+- A graphics card with hardware video decoding is recommended (Windows)
 
 ## Tips
 
@@ -83,11 +96,13 @@ Click <b>[More info] → [Run anyway]</b>. Velsub is a new program that isn't co
 | `Ctrl` + `O` | Open file |
 | `Ctrl` + `,` | Settings |
 
+- On macOS, use `⌘` instead of `Ctrl` (for example `⌘` + `O`).
 - You can change shortcuts in Settings → Shortcuts, up to two per action.
 - You can also drag video and subtitle files onto the window.
-- Settings are stored in `%APPDATA%\Velsub`.
-- To uninstall, go to Settings → Apps → Installed apps and remove Velsub. File associations are removed too. To remove settings as well, also delete `%APPDATA%\Velsub` and `%LOCALAPPDATA%\Velsub`.
+- Settings are stored in `%APPDATA%\Velsub` (Windows) or `~/Library/Application Support/Velsub` (macOS).
+- To uninstall on Windows, go to Settings → Apps → Installed apps and remove Velsub. File associations are removed too. To remove settings as well, also delete `%APPDATA%\Velsub` and `%LOCALAPPDATA%\Velsub`.
 - Portable (zip) version: delete the unzipped folder. If you set up file associations, turn them off in Settings → File associations first.
+- To uninstall on macOS, move Velsub from Applications to the Trash. To remove settings as well, also delete `~/Library/Application Support/Velsub`.
 
 ## Feedback
 
@@ -105,4 +120,4 @@ If something bothers you, please tell us in [Issues](https://github.com/vel-apps
 
 © 2026 SHOCAT
 
-Velsub uses [libmpv](https://mpv.io) (LGPL) as its playback engine. Open-source components included in Velsub, their licenses and source locations are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+Velsub uses [libmpv](https://mpv.io) (LGPL) as its playback engine. Open-source components included in Velsub, their licenses and source locations are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) (Windows) and [THIRD-PARTY-NOTICES-macOS.txt](THIRD-PARTY-NOTICES-macOS.txt) (macOS).
